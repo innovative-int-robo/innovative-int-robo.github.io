@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>革新的ロボット学習と認知発達研究専門委員会</title>
+<meta name="description" content="模倣学習・強化学習・Physical AI に関する国内外の大学・企業コミュニティのポータルサイト">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@500;700&family=EB+Garamond:wght@500;600&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="brand">
+      <img class="brand-mark" src="img/logo-mark.png" alt="革ロボ" width="44" height="44">
+      <div class="brand-text">
+        <span class="brand-title" data-i18n="siteTitle"></span>
+        <span class="brand-subtitle" data-i18n="siteSubtitle"></span>
+      </div>
+    </div>
+    <nav class="site-nav">
+      <a href="#about" data-i18n="navAbout"></a>
+      <a href="#members" data-i18n="navMembers"></a>
+      <a href="#events" data-i18n="navEvents"></a>
+      <a href="#videos" data-i18n="navVideos"></a>
+      <a href="#contact" data-i18n="navContact"></a>
+      <button id="lang-toggle" class="lang-toggle" aria-label="Switch language">
+        <span class="lang-opt" data-lang="ja">日本語</span><span class="lang-sep">/</span><span class="lang-opt" data-lang="en">EN</span>
+      </button>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container hero-inner">
+    <div class="hero-main">
+      <p class="hero-eyebrow" data-i18n="heroEyebrow"></p>
+      <h1 data-i18n="heroTitle"></h1>
+      <p class="hero-lead" data-i18n="heroLead"></p>
+      <div class="hero-keywords">
+        <span data-i18n="kwImitation"></span>
+        <span data-i18n="kwRL"></span>
+        <span data-i18n="kwPhysicalAI"></span>
+        <span data-i18n="kwCogDev"></span>
+      </div>
+    </div>
+    <a id="hero-event" class="hero-event" href="#events" hidden></a>
+  </div>
+</section>
+
+<main>
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title" data-i18n="aboutTitle"></h2>
+      <div class="about-grid">
+        <p class="about-text" data-i18n="aboutText"></p>
+        <div>
+          <h3 class="about-subtitle" data-i18n="aboutActivities"></h3>
+          <ul class="about-points">
+            <li data-i18n="aboutPoint1"></li>
+            <li data-i18n="aboutPoint2"></li>
+            <li data-i18n="aboutPoint3"></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="members" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title" data-i18n="membersTitle"></h2>
+      <p class="section-note" data-i18n="membersNote"></p>
+      <div class="filter-bar" id="member-filter">
+        <button class="filter-btn active" data-filter="all" data-i18n="filterAll"></button>
+        <button class="filter-btn" data-filter="domestic-univ" data-i18n="filterDomestic"></button>
+        <button class="filter-btn" data-filter="overseas-univ" data-i18n="filterOverseas"></button>
+        <button class="filter-btn" data-filter="company" data-i18n="filterCompany"></button>
+        <button class="filter-btn" data-filter="org" data-i18n="filterOrg"></button>
+        <button class="filter-btn" data-filter="student" data-i18n="filterStudent"></button>
+      </div>
+      <div class="card-grid" id="member-grid"></div>
+    </div>
+  </section>
+
+  <section id="events" class="section">
+    <div class="container">
+      <h2 class="section-title" data-i18n="eventsTitle"></h2>
+      <div class="event-list" id="event-list"></div>
+    </div>
+  </section>
+
+  <section id="videos" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title" data-i18n="videosTitle"></h2>
+      <p class="section-note" data-i18n="videosNote"></p>
+      <div class="video-grid" id="video-grid"></div>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <div class="container">
+      <h2 class="section-title" data-i18n="contactTitle"></h2>
+      <p class="contact-text" data-i18n="contactText"></p>
+      <p class="contact-person" data-i18n="contactPerson"></p>
+      <a class="contact-mail" href="mailto:yayukaar@gmail.com">yayukaar@gmail.com</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <p class="footer-title" data-i18n="siteTitle"></p>
+      <p class="footer-sub" data-i18n="siteSubtitle"></p>
+    </div>
+    <p class="footer-copy" data-i18n="footerCopy"></p>
+  </div>
+</footer>
+
+<script src="data/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
