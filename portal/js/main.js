@@ -155,7 +155,8 @@
 
   function applyStaticText() {
     document.documentElement.lang = lang;
-    document.title = t("siteTitle");
+    // トップページと検索結果で区別できるよう「ポータルサイト」を付ける
+    document.title = (lang === "en" ? "Portal | " : "ポータルサイト | ") + t("siteTitle");
     document.querySelectorAll("[data-i18n]").forEach(function (el) {
       el.textContent = t(el.dataset.i18n);
     });
