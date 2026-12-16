@@ -427,6 +427,16 @@ window.PORTAL_DATA = {
       ],
       url: "https://www.kawada.jp/"
     },
+    {
+      category: "company",
+      name: { ja: "ugo株式会社", en: "ugo Inc." },
+      lab: { ja: "", en: "" },
+      labUrl: "",
+      people: [
+        { name: { ja: "遠藤 雅紀", en: "Masaki Endo" }, role: "member", url: "" }
+      ],
+      url: "https://ugo.plus/"
+    },
 
     // ---------- 団体・コンソーシアム ----------
     {
