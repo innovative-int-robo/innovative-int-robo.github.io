@@ -13,6 +13,10 @@ members.html    メンバーページ（委員長／副委員長／幹事長／�
 *.jpg / *.png   members.html 用の写真
 portal/         ポータルサイト（詳しくは portal/README.md）
   data/data.js  ★掲載内容（メンバー・イベント・動画）はすべてここ
+physical_ai_community_meetup_2026/
+                2026年11月の交流会のプログラムページと登壇者写真
+sitemap.xml / robots.txt / google*.html
+                検索エンジン向け（google*.html は Search Console の確認用。消さない）
 .nojekyll       Jekyll を通さず静的ファイルをそのまま配信するための空ファイル
 ```
 
@@ -24,9 +28,7 @@ portal/         ポータルサイト（詳しくは portal/README.md）
 ポータルの普段の更新は `portal/data/data.js` を編集するだけです。
 名簿や所属はポータルが正で、`members.html` はそれに合わせて手で揃えています。
 
-## 未移行のもの
+## 旧サイト
 
-交流会イベントページ（`physical_ai_community_meetup_2026/`）はまだ旧サイトにあります。
-`index.html` と `portal/data/data.js` からは旧サイトの URL へリンクしています。
-移行したら、リンクを相対パスに戻してください
-（`index.html` は `physical_ai_community_meetup_2026/...`、`data.js` は `../physical_ai_community_meetup_2026/...`）。
+旧サイト（sig.rsj-web.org/innovative-intelligence/）のページは、このサイトへの転送ページに置き換えています。
+ページを増やしたら `sitemap.xml` にも1行追加してください。

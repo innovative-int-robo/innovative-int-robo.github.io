@@ -570,7 +570,7 @@ window.PORTAL_DATA = {
         en: "* The schedule is subject to change."
       },
       // イベント詳細ページ(portal と同じ階層の physical_ai_community_meetup_2026 フォルダ内)
-      url: "https://sig.rsj-web.org/innovative-intelligence/physical_ai_community_meetup_2026/physical_ai_community_meetup_2026.html",
+      url: "../physical_ai_community_meetup_2026/physical_ai_community_meetup_2026.html",
       linkLabel: { ja: "イベントサイトへ", en: "Event Website" }
     },
     {
